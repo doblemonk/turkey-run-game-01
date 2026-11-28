@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Trot — Great Thanksgiving Escape</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <canvas id="game" width="960" height="540" aria-label="Turkey Trot game"></canvas>
+  <div id="ui">
+    <button id="btn-start" type="button">&#9654; Start the escape</button>
+    <button id="btn-restart" type="button" hidden>&#8635; Play again</button>
+    <button id="btn-mute" type="button" aria-label="Mute sound">&#128266;</button>
+    <button id="btn-pause" type="button" hidden aria-label="Pause">II</button>
+  </div>
+  <p id="hint">Space / click: jump (twice = double flap) &middot; Down: dive &middot; &larr;/&rarr;: slow / sprint &middot; P: pause &middot; M: mute</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
