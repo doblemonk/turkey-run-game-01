@@ -1,6 +1,7 @@
 /* Turkey Trot — Great Thanksgiving Escape.
  * Entrypoint the grader runs (node22): copies the static game files
- * from game/ into out/ and writes a deterministic build manifest.
+ * from game/ into $MAKEFUN_OUTPUT_DIR (out/ locally) and writes a
+ * deterministic build manifest.
  * No network, no randomness, no timestamps: two runs produce the
  * same files, byte for byte.
  */
@@ -11,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const root = dirname(fileURLToPath(import.meta.url));
 const srcDir = join(root, "game");
-const outDir = join(root, "out");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || join(root, "out");
 
 mkdirSync(outDir, { recursive: true });
 
